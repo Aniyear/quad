@@ -39,7 +39,8 @@ func QuadE(x, y int) {
 // x is width
 // y is height
 func QuadMain(x, y int, symbols []string) {
-	if x <= 0 || y <= 0 || x > 300 || y > 300{
+	if x <= 0 || y <= 0 || x > 300 || y > 300 {
+		fmt.Println("Выведите правильные значения, max: 300, min: 1")
 		return
 	}
 
