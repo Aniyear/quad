@@ -41,13 +41,6 @@ After selecting a frame type, you will be prompted to enter the frame dimensions
 ## Code Structure
 
 ### `main.go`
-
-Contains the main function that orchestrates the program:
-- Calls functions from `bonys.go` to handle user input.
-- Calls frame-drawing functions from `quad.go` based on user input.
-
-### `bonys.go`
-
 Provides the following functions:
 - `GetFrameType(scanner *bufio.Scanner) string`: Prompts the user to select a frame type and validates input.
 - `GetDimensions(scanner *bufio.Scanner) (int, int)`: Prompts the user to enter dimensions and validates input.
