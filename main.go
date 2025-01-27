@@ -35,7 +35,7 @@ func main() {
 		tempX, err1 := strconv.Atoi(inputs[0])
 		tempY, err2 := strconv.Atoi(inputs[1])
 		if err1 != nil || err2 != nil || tempX <= 0 || tempY <= 0 {
-			fmt.Println("Only only two integers")
+			fmt.Println("Only two integers")
 			continue
 		}
 
