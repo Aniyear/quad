@@ -9,7 +9,7 @@
 
 ## File Structure
 
-- `bonys.go`: Handles user input and validation.
+- `main.go`: Handles user input and validation.
 - `quad.go`: Contains functions for drawing frames based on user input.
 
 ## How to Run
