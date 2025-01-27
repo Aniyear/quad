@@ -39,7 +39,7 @@ func QuadE(x, y int) {
 // x is width
 // y is height
 func QuadMain(x, y int, symbols []string) {
-	if x <= 0 || y <= 0 {
+	if x <= 0 || y <= 0 || x > 300 || y > 300{
 		return
 	}
 
